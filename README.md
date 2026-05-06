@@ -15,7 +15,7 @@
 
 ## 🧠 About Me
 
-I'm a **mid-level Data Analyst** actively evolving into an **AI Engineer** — bridging the gap between structured data insights and intelligent, production-ready AI systems.
+I'm a **Data Analyst** actively evolving into an **AI Engineer** — bridging the gap between structured data insights and intelligent, production-ready AI systems.
 
 - 📊 **Root skillset**: SQL, Python, BI dashboards, statistical analysis
 - 🤖 **Growing into**: LLM applications, RAG pipelines, ML model deployment
